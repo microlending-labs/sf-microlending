@@ -1,4 +1,4 @@
-﻿# Assign Loan_Pipeline_Access (ticket #11)
+# Assign Loan_Pipeline_Access (ticket #11)
 
 Applies to: UAT, production and any new DEV org.
 
