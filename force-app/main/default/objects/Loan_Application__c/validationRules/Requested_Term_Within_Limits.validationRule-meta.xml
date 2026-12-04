@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requested_Term_Within_Limits</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(Loan_Product__c)),
+  NOT(ISBLANK(Requested_Term_Months__c)),
+  OR(
+    Requested_Term_Months__c &lt; Loan_Product__r.Min_Term_Months__c,
+    Requested_Term_Months__c &gt; Loan_Product__r.Max_Term_Months__c
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Requested_Term_Months__c</errorDisplayField>
+    <errorMessage>Requested Term (Months) must be within the Min Term (Months) and Max Term (Months) of the selected loan product.</errorMessage>
+</ValidationRule>
