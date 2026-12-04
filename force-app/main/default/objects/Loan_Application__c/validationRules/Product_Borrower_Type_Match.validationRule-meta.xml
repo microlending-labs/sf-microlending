@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Borrower_Type_Match</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(Loan_Product__c)),
+  OR(
+    AND(RecordType.DeveloperName = &quot;Consumer&quot;, TEXT(Loan_Product__r.Borrower_Type__c) &lt;&gt; &quot;Individual&quot;),
+    AND(RecordType.DeveloperName = &quot;Business&quot;, TEXT(Loan_Product__r.Borrower_Type__c) &lt;&gt; &quot;Business&quot;)
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Loan_Product__c</errorDisplayField>
+    <errorMessage>Loan Product must be for the same borrower type as the application: Individual for Consumer, Business for Business.</errorMessage>
+</ValidationRule>

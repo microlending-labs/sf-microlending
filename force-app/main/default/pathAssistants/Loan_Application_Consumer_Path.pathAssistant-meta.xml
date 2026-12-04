@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Loan_Application__c</entityName>
+    <fieldName>Status__c</fieldName>
+    <masterLabel>Loan Application Consumer Path</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Check that the borrower, product, amount and term are filled in, then move the application to Submitted.&lt;/p&gt;</info>
+        <picklistValueName>Draft</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Assess the application against the product limits and record the decision, its date and, for a decline, the reason.&lt;/p&gt;</info>
+        <picklistValueName>In Review</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Confirm the application is complete and pass it to underwriting review.&lt;/p&gt;</info>
+        <picklistValueName>Submitted</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Consumer</recordTypeName>
+</PathAssistant>
