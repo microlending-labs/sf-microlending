@@ -55,4 +55,8 @@
         <recordType>Loan_Application__c.Consumer</recordType>
         <visible>true</visible>
     </recordTypeVisibilities>
+    <tabSettings>
+        <tab>Loan_Application__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>
