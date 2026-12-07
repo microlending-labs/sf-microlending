@@ -13,6 +13,10 @@ Applies to: any org that does not yet have Person Accounts enabled
 (DEV, UAT and PROD already have it; run this runbook for every new org,
 including a new DEV org).
 
+Step 7 (Path Settings) is a separate org setting and applies to every org,
+including UAT, production and any new DEV org, even if Person Accounts is
+already enabled there.
+
 In this runbook, replace `<alias>` with the alias of the target org.
 
 ## Prerequisites
@@ -82,39 +86,4 @@ Known consequences:
    **Person Accounts**. The section **Set Up Person Accounts** lists four
    steps: **Org Impact Acknowledgement**, **Create Accounts Record Type**,
    **Set Read Permissions**, **Set Organization-Wide Sharing**.
-2. Next to **Org Impact Acknowledgement**, click **View Org Impacts** and
-   review the changes. Select **I understand that enabling this feature
-   results in permanent changes to my Salesforce org.** and click
-   **Continue**. Return to the **Person Accounts** page.
-3. Click **Check Readiness** and confirm that the other three steps are
-   marked complete (a warning about profiles without **Read** on Contact
-   does not block enabling).
-4. Click **Enable Person Accounts**.
-5. In the dialog **Enable Person Accounts?** (it starts with "WARNING: You
-   can't disable this feature after it's enabled."), click **Enable**. The
-   page shows **Person Accounts Enabled** with the **Enabled on:** date.
-6. Assign the record types to the profiles that will use them.
-   1. **Setup → Users → Profiles →** `<Profile Name>`.
-   2. In **Record Type Settings**, find **Accounts** and click **Edit**.
-   3. Move **Business Borrower** and **Person Account** from
-      **Available Record Types** to **Selected Record Types**.
-   4. In **Business Account and Person Account Default Record Types**, set
-      **Business Account Default Record Type** to **Business Borrower**
-      and **Person Account Default Record Type** to **Person Account**.
-      The business default must not be **--Master--**.
-   5. Click **Save**.
-   6. Repeat for each remaining profile.
-
-## Verification
-1. Run:
-   ```
-   sf data query --query "SELECT Name, IsPersonAccount, PersonContactId FROM Account LIMIT 1" --target-org <alias>
-   ```
-   Expected: the query succeeds. In an org without Person Accounts it
-   fails because the field `IsPersonAccount` does not exist.
-2. **Setup → Person Accounts** displays the banner **Person Accounts
-   Enabled** with the line **Enabled on:** followed by the date when the
-   feature was enabled in this org.
-3. In Lightning, open the **Accounts** tab and click **New**. The dialog
-   asks to select a record type and offers **Business Borrower** and
-   **Person Account**. Click **Cancel**.
+2. Next to **Org Impact Acknowledgement**, click
