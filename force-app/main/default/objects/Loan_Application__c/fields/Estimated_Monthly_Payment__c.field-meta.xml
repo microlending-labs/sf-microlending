@@ -16,7 +16,7 @@
       / (1 - (1 + Loan_Product__r.Annual_Interest_Rate__c / 12) ^ (-Requested_Term_Months__c))
   )
 )</formula>
-    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
     <label>Estimated Monthly Payment</label>
     <precision>18</precision>
     <required>false</required>
