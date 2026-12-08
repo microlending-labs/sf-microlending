@@ -13,6 +13,10 @@ Applies to: any org that does not yet have Person Accounts enabled
 (DEV, UAT and PROD already have it; run this runbook for every new org,
 including a new DEV org).
 
+Step 7 (Path Settings) is a separate org setting and applies to every org,
+including UAT, production and any new DEV org, even if Person Accounts is
+already enabled there.
+
 In this runbook, replace `<alias>` with the alias of the target org.
 
 ## Prerequisites
@@ -104,6 +108,10 @@ Known consequences:
       The business default must not be **--Master--**.
    5. Click **Save**.
    6. Repeat for each remaining profile.
+7. Enable Path. Without it a deployed path shows stages without guidance.
+   1. **Setup → Path Settings**.
+   2. If the page shows **Enable**, click it. If Path is already enabled,
+      nothing to do.
 
 ## Verification
 1. Run:
@@ -118,3 +126,6 @@ Known consequences:
 3. In Lightning, open the **Accounts** tab and click **New**. The dialog
    asks to select a record type and offers **Business Borrower** and
    **Person Account**. Click **Cancel**.
+4. **Setup → Path Settings** shows Path as enabled. Open an opportunity with a
+   path (for example a **Loan Deal**) and expand the Path panel: **Guidance for
+   Success** is shown for the open stages.
