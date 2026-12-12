@@ -117,10 +117,16 @@
     </layoutSections>
     <relatedLists>
         <fields>NAME</fields>
+        <fields>Contact__c</fields>
+        <fields>Role__c</fields>
+        <fields>Guarantee_Amount__c</fields>
         <relatedList>Application_Party__c.Loan_Application__c</relatedList>
     </relatedLists>
     <relatedLists>
         <fields>NAME</fields>
+        <fields>Document_Type__c</fields>
+        <fields>Status__c</fields>
+        <fields>Received_Date__c</fields>
         <relatedList>Required_Document__c.Loan_Application__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>

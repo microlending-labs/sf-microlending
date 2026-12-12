@@ -233,6 +233,9 @@
     </relatedLists>
     <relatedLists>
         <fields>NAME</fields>
+        <fields>Loan_Application__c</fields>
+        <fields>Role__c</fields>
+        <fields>Guarantee_Amount__c</fields>
         <relatedList>Application_Party__c.Contact__c</relatedList>
     </relatedLists>
     <relatedObjects>AccountId</relatedObjects>
