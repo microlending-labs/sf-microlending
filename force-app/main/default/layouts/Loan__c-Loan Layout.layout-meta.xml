@@ -113,6 +113,12 @@
     </layoutSections>
     <relatedLists>
         <fields>NAME</fields>
+        <fields>Sequence__c</fields>
+        <fields>Due_Date__c</fields>
+        <fields>Principal_Due__c</fields>
+        <fields>Interest_Due__c</fields>
+        <fields>Total_Due__c</fields>
+        <fields>Status__c</fields>
         <relatedList>Installment__c.Loan__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
