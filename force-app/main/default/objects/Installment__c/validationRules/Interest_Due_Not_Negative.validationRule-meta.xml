@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interest_Due_Not_Negative</fullName>
+    <active>true</active>
+    <errorConditionFormula>Interest_Due__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Interest_Due__c</errorDisplayField>
+    <errorMessage>Interest Due cannot be negative.</errorMessage>
+</ValidationRule>
