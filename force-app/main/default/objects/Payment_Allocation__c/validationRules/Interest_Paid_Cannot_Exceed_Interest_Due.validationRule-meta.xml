@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interest_Paid_Cannot_Exceed_Interest_Due</fullName>
+    <active>true</active>
+    <errorConditionFormula>Installment__r.Interest_Paid__c
++ BLANKVALUE(Interest_Amount__c, 0)
+- IF(ISNEW(), 0, BLANKVALUE(PRIORVALUE(Interest_Amount__c), 0))
+&gt; Installment__r.Interest_Due__c</errorConditionFormula>
+    <errorMessage>Interest Paid cannot exceed Interest Due on the installment.</errorMessage>
+</ValidationRule>
