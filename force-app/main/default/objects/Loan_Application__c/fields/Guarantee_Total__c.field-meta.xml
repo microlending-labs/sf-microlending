@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Guarantee_Total__c</fullName>
+    <label>Guarantee Total</label>
+    <summarizedField>Application_Party__c.Guarantee_Amount__c</summarizedField>
+    <summaryForeignKey>Application_Party__c.Loan_Application__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>
