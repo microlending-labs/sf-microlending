@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_Requires_Complete_Documents</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISCHANGED(Status__c), ISPICKVAL(Status__c, &quot;Approved&quot;), NOT(Documents_Complete__c))</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Status cannot be Approved while documents are outstanding or no document is recorded.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Guarantee_Amount_Required_For_Guarantor</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Role__c, &quot;Guarantor&quot;), ISBLANK(Guarantee_Amount__c))</errorConditionFormula>
+    <errorDisplayField>Guarantee_Amount__c</errorDisplayField>
+    <errorMessage>Guarantee Amount is required when Role is Guarantor.</errorMessage>
+</ValidationRule>
