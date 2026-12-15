@@ -88,7 +88,7 @@
     </layoutSections>
     <relatedLists>
         <fields>NAME</fields>
-        <fields>Payment__c</fields>
+        <fields>Payment__c.NAME</fields>
         <fields>Principal_Amount__c</fields>
         <fields>Interest_Amount__c</fields>
         <fields>Penalty_Amount__c</fields>
