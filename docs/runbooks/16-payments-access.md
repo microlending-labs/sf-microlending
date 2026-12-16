@@ -1,6 +1,12 @@
 # Payments: administrator access (ticket #16)
 
-Applies to: UAT and production. Run after the deployment of the Payment__c and Payment_Allocation__c objects and the Payments_Access permission set.
+## Applies to
+
+- UAT: required
+- Production: required
+- New DEV orgs: required
+
+Run after the deployment of the Payment__c and Payment_Allocation__c objects and the Payments_Access permission set.
 
 ## Steps
 1. Setup -> Users -> Permission Sets -> Payments Access -> Manage Assignments -> Add Assignments.
@@ -10,6 +16,6 @@ Assignments are not metadata and are not deployed, so these steps are repeated i
 
 ## Check
 1. Log in as one of these users, App Launcher -> Payments: the Payments tab opens.
-2. Open a payment: Loan, Amount, Payment Date, Channel, External Reference, Status, Allocated Amount and Unallocated Amount are shown. External Reference and Status can be edited; the others are not editable in the permission set (required, master-detail or calculated).
+2. Open a payment: Loan, Amount, Payment Date, Channel, External Reference, Status, Allocated Amount and Unallocated Amount are shown. Amount, Payment Date, Channel, External Reference and Status can be edited; Loan, Allocated Amount and Unallocated Amount are read-only.
 3. Open an allocation: Principal Amount, Interest Amount and Penalty Amount can be edited; Total is shown and read-only.
 4. Open an installment and its loan: Principal Paid, Interest Paid, Penalty Paid and Outstanding (installment), Total Principal Paid, Total Interest Paid and Outstanding Principal (loan) are shown and read-only.
