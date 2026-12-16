@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Allocations_Cannot_Exceed_Payment_Amount</fullName>
+    <active>true</active>
+    <errorConditionFormula>Payment__r.Allocated_Amount__c
++ BLANKVALUE(Principal_Amount__c, 0) + BLANKVALUE(Interest_Amount__c, 0) + BLANKVALUE(Penalty_Amount__c, 0)
+- IF(ISNEW(), 0, BLANKVALUE(PRIORVALUE(Principal_Amount__c), 0) + BLANKVALUE(PRIORVALUE(Interest_Amount__c), 0) + BLANKVALUE(PRIORVALUE(Penalty_Amount__c), 0))
+&gt; Payment__r.Amount__c</errorConditionFormula>
+    <errorMessage>The allocations of a payment cannot exceed its Amount.</errorMessage>
+</ValidationRule>
