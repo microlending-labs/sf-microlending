@@ -74,6 +74,10 @@
                 <behavior>Readonly</behavior>
                 <field>Documents_Complete__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Latest_Bureau_Score__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
@@ -124,6 +128,12 @@
         <fields>Status__c</fields>
         <fields>Received_Date__c</fields>
         <relatedList>Required_Document__c.Loan_Application__c</relatedList>
+    </relatedLists>
+    <relatedLists>
+        <fields>NAME</fields>
+        <fields>Report_Date__c</fields>
+        <fields>Bureau_Score__c</fields>
+        <relatedList>Credit_Report__c.Loan_Application__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showHighlightsPanel>false</showHighlightsPanel>

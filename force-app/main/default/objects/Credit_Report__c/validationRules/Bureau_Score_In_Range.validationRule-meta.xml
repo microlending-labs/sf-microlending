@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bureau_Score_In_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Bureau_Score__c)), OR(Bureau_Score__c &lt; 300, Bureau_Score__c &gt; 850))</errorConditionFormula>
+    <errorDisplayField>Bureau_Score__c</errorDisplayField>
+    <errorMessage>Bureau Score must be between 300 and 850.</errorMessage>
+</ValidationRule>

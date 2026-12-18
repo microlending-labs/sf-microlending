@@ -153,13 +153,13 @@
     <enableSharing>true</enableSharing>
     <enableStreamingApi>true</enableStreamingApi>
     <externalSharingModel>ControlledByParent</externalSharingModel>
-    <label>Payment</label>
+    <label>Loan Payment</label>
     <nameField>
         <displayFormat>PAY-{000000}</displayFormat>
         <label>Payment Name</label>
         <type>AutoNumber</type>
     </nameField>
-    <pluralLabel>Payments</pluralLabel>
+    <pluralLabel>Loan Payments</pluralLabel>
     <searchLayouts></searchLayouts>
     <sharingModel>ControlledByParent</sharingModel>
     <visibility>Public</visibility>
