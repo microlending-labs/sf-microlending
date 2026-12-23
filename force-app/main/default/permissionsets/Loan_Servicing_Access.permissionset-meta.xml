@@ -8,7 +8,6 @@
     <fieldPermissions><editable>true</editable><field>Credit_Report__c.Bureau_Score__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Credit_Report__c.Delinquencies_24M__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Credit_Report__c.Open_Loans_Count__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Raw_Response__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Credit_Report__c.Subject__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Credit_Report__c.Total_Debt__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Loan_Application__c.Latest_Bureau_Score__c</field><readable>true</readable></fieldPermissions>
