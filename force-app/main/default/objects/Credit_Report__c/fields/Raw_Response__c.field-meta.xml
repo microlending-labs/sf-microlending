@@ -6,4 +6,6 @@
     <trackTrending>false</trackTrending>
     <type>LongTextArea</type>
     <visibleLines>10</visibleLines>
+    <description>Full raw response from the credit bureau. Contains sensitive personal and financial data.</description>
+    <securityClassification>Confidential</securityClassification>
 </CustomField>
