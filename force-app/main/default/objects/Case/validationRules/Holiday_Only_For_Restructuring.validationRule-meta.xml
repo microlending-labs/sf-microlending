@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Holiday_Only_For_Restructuring</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Requested_Holiday_Months__c)), NOT(ISPICKVAL(Category__c, &quot;Restructuring Request&quot;)))</errorConditionFormula>
+    <errorDisplayField>Requested_Holiday_Months__c</errorDisplayField>
+    <errorMessage>Requested Payment Holiday (Months) must be empty unless Category is Restructuring Request.</errorMessage>
+</ValidationRule>

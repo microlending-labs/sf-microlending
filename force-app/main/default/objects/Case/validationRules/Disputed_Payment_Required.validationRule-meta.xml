@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disputed_Payment_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Category__c, &quot;Payment Dispute&quot;), ISBLANK(Disputed_Payment__c))</errorConditionFormula>
+    <errorDisplayField>Disputed_Payment__c</errorDisplayField>
+    <errorMessage>Disputed Payment is required when Category is Payment Dispute.</errorMessage>
+</ValidationRule>
