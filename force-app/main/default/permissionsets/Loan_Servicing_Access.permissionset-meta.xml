@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Access to loan servicing cases and credit reports.</description>
+    <fieldPermissions><editable>true</editable><field>Case.Disputed_Payment__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Case.Loan__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Case.Requested_Holiday_Months__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Case.Resolution__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Bureau_Score__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Delinquencies_24M__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Open_Loans_Count__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Subject__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Credit_Report__c.Total_Debt__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Loan_Application__c.Latest_Bureau_Score__c</field><readable>true</readable></fieldPermissions>
+    <label>Loan Servicing Access</label>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>false</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Case</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Credit_Report__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+    <objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Loan_Application__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+    <recordTypeVisibilities><recordType>Case.Loan_Servicing</recordType><visible>true</visible></recordTypeVisibilities>
+</PermissionSet>

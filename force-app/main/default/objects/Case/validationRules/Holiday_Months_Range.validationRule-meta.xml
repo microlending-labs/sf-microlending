@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Holiday_Months_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Category__c, &quot;Restructuring Request&quot;), NOT(ISBLANK(Requested_Holiday_Months__c)), OR(Requested_Holiday_Months__c &lt; 1, Requested_Holiday_Months__c &gt; 6))</errorConditionFormula>
+    <errorDisplayField>Requested_Holiday_Months__c</errorDisplayField>
+    <errorMessage>Requested Payment Holiday (Months) must be between 1 and 6.</errorMessage>
+</ValidationRule>
