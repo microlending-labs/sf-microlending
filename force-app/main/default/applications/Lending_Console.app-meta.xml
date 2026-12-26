@@ -17,7 +17,11 @@
     <tabs>standard-Account</tabs>
     <tabs>standard-Contact</tabs>
     <tabs>standard-Opportunity</tabs>
+    <tabs>Loan_Application__c</tabs>
+    <tabs>Loan__c</tabs>
+    <tabs>Payment__c</tabs>
     <tabs>standard-Case</tabs>
+    <tabs>Loan_Product__c</tabs>
     <tabs>standard-report</tabs>
     <tabs>standard-Dashboard</tabs>
     <uiType>Lightning</uiType>
