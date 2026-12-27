@@ -2,6 +2,7 @@
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Business_Borrower</fullName>
     <active>true</active>
+    <compactLayoutAssignment>Business_Borrower_Highlights</compactLayoutAssignment>
     <label>Business Borrower</label>
     <picklistValues>
         <picklist>AccountSource</picklist>
