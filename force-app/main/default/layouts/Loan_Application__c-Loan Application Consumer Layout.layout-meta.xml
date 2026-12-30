@@ -131,6 +131,8 @@
     </relatedLists>
     <relatedLists>
         <fields>NAME</fields>
+        <fields>Report_Date__c</fields>
+        <fields>Bureau_Score__c</fields>
         <relatedList>Credit_Report__c.Loan_Application__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>

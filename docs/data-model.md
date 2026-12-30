@@ -77,7 +77,7 @@ borrower questions and follow up on overdue loans.
 ### Installment__c
 
 One line of a loan's repayment schedule: the due date and the amounts due and paid. It is used to see what the
-borrower has to pay and when.
+borrower has to pay and when. The Front Office works with it when answering borrower questions.
 
 ### Payment__c
 
@@ -87,7 +87,7 @@ that a borrower's payment arrived.
 ### Payment_Allocation__c
 
 The part of one payment applied to one installment, split into principal, interest and penalty. It connects payments
-with the repayment schedule.
+with the repayment schedule. The Front Office checks it to explain how a payment was applied.
 
 ## Design decisions
 
