@@ -19,19 +19,19 @@ erDiagram
     Contact |o..o{ Lead : "ConvertedContactId (lookup)"
     Opportunity |o..o{ Lead : "ConvertedOpportunityId (lookup)"
 
-    Account |o..o{ Loan_Application__c : "Borrower__c (lookup)"
-    Loan_Product__c |o..o{ Loan_Application__c : "Loan_Product__c (lookup)"
+    Account ||..o{ Loan_Application__c : "Borrower__c (lookup)"
+    Loan_Product__c ||..o{ Loan_Application__c : "Loan_Product__c (lookup)"
     Opportunity |o..o{ Loan_Application__c : "Opportunity__c (lookup)"
 
     Loan_Application__c ||--o{ Application_Party__c : "Loan_Application__c (master-detail)"
-    Contact |o..o{ Application_Party__c : "Contact__c (lookup)"
+    Contact ||..o{ Application_Party__c : "Contact__c (lookup)"
     Loan_Application__c ||--o{ Required_Document__c : "Loan_Application__c (master-detail)"
     Loan_Application__c ||--o{ Credit_Report__c : "Loan_Application__c (master-detail)"
     Contact |o..o{ Credit_Report__c : "Subject__c (lookup)"
 
-    Account |o..o{ Loan__c : "Borrower__c (lookup)"
-    Loan_Application__c |o..o{ Loan__c : "Loan_Application__c (lookup)"
-    Loan_Product__c |o..o{ Loan__c : "Loan_Product__c (lookup)"
+    Account ||..o{ Loan__c : "Borrower__c (lookup)"
+    Loan_Application__c ||..o{ Loan__c : "Loan_Application__c (lookup)"
+    Loan_Product__c ||..o{ Loan__c : "Loan_Product__c (lookup)"
 
     Loan__c ||--o{ Installment__c : "Loan__c (master-detail)"
     Loan__c ||--o{ Payment__c : "Loan__c (master-detail)"
