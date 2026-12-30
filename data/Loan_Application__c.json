@@ -1,0 +1,168 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef1"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef1",
+            "Loan_Product__c": "@Loan_Product__cRef1",
+            "Requested_Amount__c": 6000,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef2"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef9",
+            "Loan_Product__c": "@Loan_Product__cRef4",
+            "Requested_Amount__c": 6100,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef3"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef2",
+            "Loan_Product__c": "@Loan_Product__cRef2",
+            "Requested_Amount__c": 6200,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef4"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef10",
+            "Loan_Product__c": "@Loan_Product__cRef5",
+            "Requested_Amount__c": 6300,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef5"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef3",
+            "Loan_Product__c": "@Loan_Product__cRef3",
+            "Requested_Amount__c": 6400,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef6"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef11",
+            "Loan_Product__c": "@Loan_Product__cRef6",
+            "Requested_Amount__c": 6500,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Approved",
+            "Decision_Date__c": "2025-10-30"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef7"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef4",
+            "Loan_Product__c": "@Loan_Product__cRef1",
+            "Requested_Amount__c": 6600,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "In Review"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef8"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef12",
+            "Loan_Product__c": "@Loan_Product__cRef4",
+            "Requested_Amount__c": 6700,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "In Review"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef9"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef5",
+            "Loan_Product__c": "@Loan_Product__cRef2",
+            "Requested_Amount__c": 6800,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Submitted"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef10"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef13",
+            "Loan_Product__c": "@Loan_Product__cRef5",
+            "Requested_Amount__c": 6900,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Draft"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef11"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Business",
+            "Borrower__c": "@AccountRef6",
+            "Loan_Product__c": "@Loan_Product__cRef3",
+            "Requested_Amount__c": 7000,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Declined",
+            "Decision_Date__c": "2025-10-30",
+            "Decline_Reason__c": "Insufficient Income"
+        },
+        {
+            "attributes": {
+                "type": "Loan_Application__c",
+                "referenceId": "Loan_Application__cRef12"
+            },
+            "RecordTypeId": "@RT:Loan_Application__c.Consumer",
+            "Borrower__c": "@AccountRef14",
+            "Loan_Product__c": "@Loan_Product__cRef6",
+            "Requested_Amount__c": 7100,
+            "Requested_Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Withdrawn"
+        }
+    ]
+}

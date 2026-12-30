@@ -1,0 +1,56 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Credit_Report__c",
+                "referenceId": "Credit_Report__cRef1"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef1",
+            "Subject__c": "@ContactRef1",
+            "Report_Date__c": "2025-09-30",
+            "Bureau_Score__c": 710,
+            "Open_Loans_Count__c": 1,
+            "Total_Debt__c": 1500,
+            "Delinquencies_24M__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Credit_Report__c",
+                "referenceId": "Credit_Report__cRef2"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef2",
+            "Subject__c": "@Person:AccountRef9",
+            "Report_Date__c": "2025-09-30",
+            "Bureau_Score__c": 710,
+            "Open_Loans_Count__c": 1,
+            "Total_Debt__c": 1500,
+            "Delinquencies_24M__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Credit_Report__c",
+                "referenceId": "Credit_Report__cRef3"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef7",
+            "Subject__c": "@ContactRef14",
+            "Report_Date__c": "2025-09-30",
+            "Bureau_Score__c": 710,
+            "Open_Loans_Count__c": 1,
+            "Total_Debt__c": 1500,
+            "Delinquencies_24M__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Credit_Report__c",
+                "referenceId": "Credit_Report__cRef4"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef11",
+            "Subject__c": "@ContactRef13",
+            "Report_Date__c": "2025-09-30",
+            "Bureau_Score__c": 520,
+            "Open_Loans_Count__c": 1,
+            "Total_Debt__c": 1500,
+            "Delinquencies_24M__c": 0
+        }
+    ]
+}

@@ -1,0 +1,279 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef1"
+            },
+            "Payment__c": "@Payment__cRef1",
+            "Installment__c": "@Installment__cRef1",
+            "Principal_Amount__c": 464.39,
+            "Interest_Amount__c": 80,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef2"
+            },
+            "Payment__c": "@Payment__cRef2",
+            "Installment__c": "@Installment__cRef2",
+            "Principal_Amount__c": 470.58,
+            "Interest_Amount__c": 73.81,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef3"
+            },
+            "Payment__c": "@Payment__cRef3",
+            "Installment__c": "@Installment__cRef3",
+            "Principal_Amount__c": 476.86,
+            "Interest_Amount__c": 67.53,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef4"
+            },
+            "Payment__c": "@Payment__cRef4",
+            "Installment__c": "@Installment__cRef13",
+            "Principal_Amount__c": 467.75,
+            "Interest_Amount__c": 91.5,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef5"
+            },
+            "Payment__c": "@Payment__cRef5",
+            "Installment__c": "@Installment__cRef14",
+            "Principal_Amount__c": 474.77,
+            "Interest_Amount__c": 84.48,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef6"
+            },
+            "Payment__c": "@Payment__cRef6",
+            "Installment__c": "@Installment__cRef15",
+            "Principal_Amount__c": 481.89,
+            "Interest_Amount__c": 77.36,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef7"
+            },
+            "Payment__c": "@Payment__cRef7",
+            "Installment__c": "@Installment__cRef25",
+            "Principal_Amount__c": 516.67,
+            "Interest_Amount__c": 56.83,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef8"
+            },
+            "Payment__c": "@Payment__cRef8",
+            "Installment__c": "@Installment__cRef26",
+            "Principal_Amount__c": 516.67,
+            "Interest_Amount__c": 52.1,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef9"
+            },
+            "Payment__c": "@Payment__cRef9",
+            "Installment__c": "@Installment__cRef27",
+            "Principal_Amount__c": 516.67,
+            "Interest_Amount__c": 47.36,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef10"
+            },
+            "Payment__c": "@Payment__cRef10",
+            "Installment__c": "@Installment__cRef37",
+            "Principal_Amount__c": 496.75,
+            "Interest_Amount__c": 63,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef11"
+            },
+            "Payment__c": "@Payment__cRef11",
+            "Installment__c": "@Installment__cRef38",
+            "Principal_Amount__c": 501.72,
+            "Interest_Amount__c": 58.03,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef12"
+            },
+            "Payment__c": "@Payment__cRef12",
+            "Installment__c": "@Installment__cRef49",
+            "Principal_Amount__c": 0,
+            "Interest_Amount__c": 106.67,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef13"
+            },
+            "Payment__c": "@Payment__cRef13",
+            "Installment__c": "@Installment__cRef50",
+            "Principal_Amount__c": 0,
+            "Interest_Amount__c": 106.67,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef14"
+            },
+            "Payment__c": "@Payment__cRef14",
+            "Installment__c": "@Installment__cRef61",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 48.75,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef15"
+            },
+            "Payment__c": "@Payment__cRef15",
+            "Installment__c": "@Installment__cRef62",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 44.69,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef16"
+            },
+            "Payment__c": "@Payment__cRef16",
+            "Installment__c": "@Installment__cRef63",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 40.62,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef17"
+            },
+            "Payment__c": "@Payment__cRef17",
+            "Installment__c": "@Installment__cRef64",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 36.56,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef18"
+            },
+            "Payment__c": "@Payment__cRef18",
+            "Installment__c": "@Installment__cRef65",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 32.5,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef19"
+            },
+            "Payment__c": "@Payment__cRef19",
+            "Installment__c": "@Installment__cRef66",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 28.44,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef20"
+            },
+            "Payment__c": "@Payment__cRef20",
+            "Installment__c": "@Installment__cRef67",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 24.37,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef21"
+            },
+            "Payment__c": "@Payment__cRef21",
+            "Installment__c": "@Installment__cRef68",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 20.31,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef22"
+            },
+            "Payment__c": "@Payment__cRef22",
+            "Installment__c": "@Installment__cRef69",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 16.25,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef23"
+            },
+            "Payment__c": "@Payment__cRef23",
+            "Installment__c": "@Installment__cRef70",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 12.19,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef24"
+            },
+            "Payment__c": "@Payment__cRef24",
+            "Installment__c": "@Installment__cRef71",
+            "Principal_Amount__c": 541.67,
+            "Interest_Amount__c": 8.12,
+            "Penalty_Amount__c": 0
+        },
+        {
+            "attributes": {
+                "type": "Payment_Allocation__c",
+                "referenceId": "Payment_Allocation__cRef25"
+            },
+            "Payment__c": "@Payment__cRef25",
+            "Installment__c": "@Installment__cRef72",
+            "Principal_Amount__c": 541.63,
+            "Interest_Amount__c": 4.06,
+            "Penalty_Amount__c": 0
+        }
+    ]
+}

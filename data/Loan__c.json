@@ -1,0 +1,94 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef1"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef1",
+            "Borrower__c": "@AccountRef1",
+            "Loan_Product__c": "@Loan_Product__cRef1",
+            "Principal__c": 6000,
+            "Annual_Interest_Rate__c": 16,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Active",
+            "Disbursement_Date__c": "2026-09-15"
+        },
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef2"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef2",
+            "Borrower__c": "@AccountRef9",
+            "Loan_Product__c": "@Loan_Product__cRef4",
+            "Principal__c": 6100,
+            "Annual_Interest_Rate__c": 18,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Active",
+            "Disbursement_Date__c": "2026-09-15"
+        },
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef3"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef3",
+            "Borrower__c": "@AccountRef2",
+            "Loan_Product__c": "@Loan_Product__cRef2",
+            "Principal__c": 6200,
+            "Annual_Interest_Rate__c": 11,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Active",
+            "Disbursement_Date__c": "2026-09-15"
+        },
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef4"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef4",
+            "Borrower__c": "@AccountRef10",
+            "Loan_Product__c": "@Loan_Product__cRef5",
+            "Principal__c": 6300,
+            "Annual_Interest_Rate__c": 12,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Overdue",
+            "Disbursement_Date__c": "2026-08-15"
+        },
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef5"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef5",
+            "Borrower__c": "@AccountRef3",
+            "Loan_Product__c": "@Loan_Product__cRef3",
+            "Principal__c": 6400,
+            "Annual_Interest_Rate__c": 20,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Overdue",
+            "Disbursement_Date__c": "2026-08-15"
+        },
+        {
+            "attributes": {
+                "type": "Loan__c",
+                "referenceId": "Loan__cRef6"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef6",
+            "Borrower__c": "@AccountRef11",
+            "Loan_Product__c": "@Loan_Product__cRef6",
+            "Principal__c": 6500,
+            "Annual_Interest_Rate__c": 9,
+            "Term_Months__c": 12,
+            "Branch__c": "North",
+            "Status__c": "Closed",
+            "Disbursement_Date__c": "2025-11-30"
+        }
+    ]
+}

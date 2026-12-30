@@ -1,0 +1,112 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef1"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef1",
+            "Contact__c": "@ContactRef1",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef2"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef2",
+            "Contact__c": "@Person:AccountRef9",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef3"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef3",
+            "Contact__c": "@ContactRef2",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef4"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef4",
+            "Contact__c": "@Person:AccountRef10",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef5"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef5",
+            "Contact__c": "@ContactRef4",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef6"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef6",
+            "Contact__c": "@Person:AccountRef11",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef7"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef7",
+            "Contact__c": "@ContactRef14",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef8"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef8",
+            "Contact__c": "@Person:AccountRef12",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef9"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef9",
+            "Contact__c": "@ContactRef8",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef10"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef10",
+            "Contact__c": "@Person:AccountRef13",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef11"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef11",
+            "Contact__c": "@ContactRef13",
+            "Role__c": "Borrower"
+        },
+        {
+            "attributes": {
+                "type": "Application_Party__c",
+                "referenceId": "Application_Party__cRef12"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef12",
+            "Contact__c": "@Person:AccountRef14",
+            "Role__c": "Borrower"
+        }
+    ]
+}

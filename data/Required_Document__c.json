@@ -1,0 +1,240 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef1"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef1",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef2"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef1",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef3"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef2",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef4"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef2",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef5"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef3",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef6"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef3",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef7"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef4",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef8"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef4",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef9"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef5",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef10"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef5",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef11"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef6",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef12"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef6",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef13"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef7",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef14"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef7",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef15"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef8",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef16"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef8",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef17"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef9",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef18"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef9",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Received",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef19"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef10",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Missing"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef20"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef10",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Missing"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef21"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef11",
+            "Document_Type__c": "Business Registration",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef22"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef11",
+            "Document_Type__c": "Financial Report",
+            "Status__c": "Verified",
+            "Received_Date__c": "2025-09-30"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef23"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef12",
+            "Document_Type__c": "ID Document",
+            "Status__c": "Missing"
+        },
+        {
+            "attributes": {
+                "type": "Required_Document__c",
+                "referenceId": "Required_Document__cRef24"
+            },
+            "Loan_Application__c": "@Loan_Application__cRef12",
+            "Document_Type__c": "Income Statement",
+            "Status__c": "Missing"
+        }
+    ]
+}

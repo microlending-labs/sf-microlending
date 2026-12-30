@@ -1,0 +1,85 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef1"
+            },
+            "LastName": "Prospect1 (Demo)",
+            "Company": "Prospect Firm 1 (Demo)",
+            "Borrower_Type__c": "Business",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 3000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        },
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef2"
+            },
+            "LastName": "Prospect2 (Demo)",
+            "Company": "Prospect Firm 2 (Demo)",
+            "Borrower_Type__c": "Business",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 3500,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        },
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef3"
+            },
+            "LastName": "Prospect3 (Demo)",
+            "Company": "Prospect Firm 3 (Demo)",
+            "Borrower_Type__c": "Business",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 4000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        },
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef4"
+            },
+            "LastName": "Prospect4 (Demo)",
+            "Borrower_Type__c": "Individual",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 4500,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        },
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef5"
+            },
+            "LastName": "Prospect5 (Demo)",
+            "Borrower_Type__c": "Individual",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 5000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        },
+        {
+            "attributes": {
+                "type": "Lead",
+                "referenceId": "LeadRef6"
+            },
+            "LastName": "Prospect6 (Demo)",
+            "Borrower_Type__c": "Individual",
+            "Status": "New",
+            "Branch__c": "North",
+            "Requested_Amount__c": 5500,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Equipment"
+        }
+    ]
+}
