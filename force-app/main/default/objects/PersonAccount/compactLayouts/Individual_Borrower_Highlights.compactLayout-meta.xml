@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Individual_Borrower_Highlights</fullName>
+    <fields>Name</fields>
+    <fields>Phone</fields>
+    <fields>Employment_Type__pc</fields>
+    <fields>Monthly_Income__pc</fields>
+    <fields>Risk_Grade__c</fields>
+    <fields>Blacklisted__c</fields>
+    <fields>Branch__c</fields>
+    <label>Individual Borrower Highlights</label>
+</CompactLayout>
