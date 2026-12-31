@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Decided_This_Month</fullName>
+    <columns>NAME</columns>
+    <columns>Borrower__c</columns>
+    <columns>Status__c</columns>
+    <columns>Decision_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Decision_Date__c</field>
+        <operation>equals</operation>
+        <value>THIS_MONTH</value>
+    </filters>
+    <label>Decided This Month</label>
+</ListView>

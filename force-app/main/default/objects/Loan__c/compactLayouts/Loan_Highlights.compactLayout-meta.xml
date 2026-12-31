@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Highlights</fullName>
+    <fields>Name</fields>
+    <fields>Borrower__c</fields>
+    <fields>Status__c</fields>
+    <fields>Principal__c</fields>
+    <fields>Outstanding_Principal__c</fields>
+    <fields>Days_Past_Due__c</fields>
+    <fields>Maturity_Date__c</fields>
+    <label>Loan Highlights</label>
+</CompactLayout>
