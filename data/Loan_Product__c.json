@@ -1,0 +1,112 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef1"
+            },
+            "Name": "Working Capital Loan (Demo)",
+            "Product_Code__c": "DEMO-BUS-01",
+            "Borrower_Type__c": "Business",
+            "Repayment_Type__c": "Annuity",
+            "Min_Amount__c": 1000,
+            "Max_Amount__c": 50000,
+            "Min_Term_Months__c": 3,
+            "Max_Term_Months__c": 24,
+            "Annual_Interest_Rate__c": 16,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef2"
+            },
+            "Name": "Equipment Loan (Demo)",
+            "Product_Code__c": "DEMO-BUS-02",
+            "Borrower_Type__c": "Business",
+            "Repayment_Type__c": "Differentiated",
+            "Min_Amount__c": 5000,
+            "Max_Amount__c": 100000,
+            "Min_Term_Months__c": 6,
+            "Max_Term_Months__c": 60,
+            "Annual_Interest_Rate__c": 11,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef3"
+            },
+            "Name": "Bridge Loan (Demo)",
+            "Product_Code__c": "DEMO-BUS-03",
+            "Borrower_Type__c": "Business",
+            "Repayment_Type__c": "Bullet",
+            "Min_Amount__c": 2000,
+            "Max_Amount__c": 40000,
+            "Min_Term_Months__c": 3,
+            "Max_Term_Months__c": 12,
+            "Annual_Interest_Rate__c": 20,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef4"
+            },
+            "Name": "Personal Loan (Demo)",
+            "Product_Code__c": "DEMO-IND-01",
+            "Borrower_Type__c": "Individual",
+            "Repayment_Type__c": "Annuity",
+            "Min_Amount__c": 500,
+            "Max_Amount__c": 10000,
+            "Min_Term_Months__c": 3,
+            "Max_Term_Months__c": 36,
+            "Annual_Interest_Rate__c": 18,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef5"
+            },
+            "Name": "Car Loan (Demo)",
+            "Product_Code__c": "DEMO-IND-02",
+            "Borrower_Type__c": "Individual",
+            "Repayment_Type__c": "Annuity",
+            "Min_Amount__c": 2000,
+            "Max_Amount__c": 30000,
+            "Min_Term_Months__c": 6,
+            "Max_Term_Months__c": 60,
+            "Annual_Interest_Rate__c": 12,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        },
+        {
+            "attributes": {
+                "type": "Loan_Product__c",
+                "referenceId": "Loan_Product__cRef6"
+            },
+            "Name": "Education Loan (Demo)",
+            "Product_Code__c": "DEMO-IND-03",
+            "Borrower_Type__c": "Individual",
+            "Repayment_Type__c": "Differentiated",
+            "Min_Amount__c": 1000,
+            "Max_Amount__c": 15000,
+            "Min_Term_Months__c": 6,
+            "Max_Term_Months__c": 48,
+            "Annual_Interest_Rate__c": 9,
+            "Origination_Fee_Percent__c": 1,
+            "Penalty_Daily_Rate__c": 0.1,
+            "Is_Active__c": true
+        }
+    ]
+}

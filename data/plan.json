@@ -1,0 +1,86 @@
+[
+    {
+        "sobject": "Case",
+        "files": [
+            "Case.json"
+        ]
+    },
+    {
+        "sobject": "Installment__c",
+        "files": [
+            "Installment__c.json"
+        ]
+    },
+    {
+        "sobject": "Payment__c",
+        "files": [
+            "Payment__c.json"
+        ]
+    },
+    {
+        "sobject": "Required_Document__c",
+        "files": [
+            "Required_Document__c.json"
+        ]
+    },
+    {
+        "sobject": "Loan_Product__c",
+        "files": [
+            "Loan_Product__c.json"
+        ]
+    },
+    {
+        "sobject": "Lead",
+        "files": [
+            "Lead.json"
+        ]
+    },
+    {
+        "sobject": "Contact",
+        "files": [
+            "Contact.json"
+        ]
+    },
+    {
+        "sobject": "Loan__c",
+        "files": [
+            "Loan__c.json"
+        ]
+    },
+    {
+        "sobject": "Account",
+        "files": [
+            "Account.json"
+        ]
+    },
+    {
+        "sobject": "Application_Party__c",
+        "files": [
+            "Application_Party__c.json"
+        ]
+    },
+    {
+        "sobject": "Credit_Report__c",
+        "files": [
+            "Credit_Report__c.json"
+        ]
+    },
+    {
+        "sobject": "Payment_Allocation__c",
+        "files": [
+            "Payment_Allocation__c.json"
+        ]
+    },
+    {
+        "sobject": "Opportunity",
+        "files": [
+            "Opportunity.json"
+        ]
+    },
+    {
+        "sobject": "Loan_Application__c",
+        "files": [
+            "Loan_Application__c.json"
+        ]
+    }
+]

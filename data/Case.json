@@ -1,0 +1,42 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Case",
+                "referenceId": "CaseRef1"
+            },
+            "RecordTypeId": "@RT:Case.Loan_Servicing",
+            "AccountId": "@AccountRef1",
+            "Loan__c": "@Loan__cRef1",
+            "Category__c": "General Question",
+            "Status": "New",
+            "Subject": "Question about the schedule (Demo)"
+        },
+        {
+            "attributes": {
+                "type": "Case",
+                "referenceId": "CaseRef2"
+            },
+            "RecordTypeId": "@RT:Case.Loan_Servicing",
+            "AccountId": "@AccountRef10",
+            "Loan__c": "@Loan__cRef4",
+            "Category__c": "Restructuring Request",
+            "Requested_Holiday_Months__c": 2,
+            "Status": "In Progress",
+            "Subject": "Payment holiday request (Demo)"
+        },
+        {
+            "attributes": {
+                "type": "Case",
+                "referenceId": "CaseRef3"
+            },
+            "RecordTypeId": "@RT:Case.Loan_Servicing",
+            "AccountId": "@AccountRef11",
+            "Loan__c": "@Loan__cRef6",
+            "Category__c": "Complaint",
+            "Status": "Resolved",
+            "Resolution__c": "Explained the closing statement.",
+            "Subject": "Closing statement complaint (Demo)"
+        }
+    ]
+}

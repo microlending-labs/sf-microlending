@@ -1,0 +1,64 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Opportunity",
+                "referenceId": "OpportunityRef1"
+            },
+            "AccountId": "@AccountRef1",
+            "Name": "Loan deal - Amber Kite Bakery (Demo)",
+            "RecordTypeId": "@RT:Opportunity.Loan_Deal",
+            "StageName": "Application In Progress",
+            "CloseDate": "2027-01-29",
+            "Branch__c": "North",
+            "Requested_Amount__c": 10000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Working Capital"
+        },
+        {
+            "attributes": {
+                "type": "Opportunity",
+                "referenceId": "OpportunityRef2"
+            },
+            "AccountId": "@AccountRef2",
+            "Name": "Loan deal - Blue Pebble Logistics (Demo)",
+            "RecordTypeId": "@RT:Opportunity.Loan_Deal",
+            "StageName": "Application In Progress",
+            "CloseDate": "2027-01-29",
+            "Branch__c": "North",
+            "Requested_Amount__c": 10000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Working Capital"
+        },
+        {
+            "attributes": {
+                "type": "Opportunity",
+                "referenceId": "OpportunityRef3"
+            },
+            "AccountId": "@AccountRef3",
+            "Name": "Loan deal - Copper Fern Studio (Demo)",
+            "RecordTypeId": "@RT:Opportunity.Loan_Deal",
+            "StageName": "Application In Progress",
+            "CloseDate": "2027-01-29",
+            "Branch__c": "North",
+            "Requested_Amount__c": 10000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Working Capital"
+        },
+        {
+            "attributes": {
+                "type": "Opportunity",
+                "referenceId": "OpportunityRef4"
+            },
+            "AccountId": "@AccountRef4",
+            "Name": "Loan deal - Golden Acorn Builders (Demo)",
+            "RecordTypeId": "@RT:Opportunity.Loan_Deal",
+            "StageName": "Application In Progress",
+            "CloseDate": "2027-01-29",
+            "Branch__c": "North",
+            "Requested_Amount__c": 10000,
+            "Requested_Term_Months__c": 12,
+            "Loan_Purpose__c": "Working Capital"
+        }
+    ]
+}
